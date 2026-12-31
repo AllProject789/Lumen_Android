@@ -14,6 +14,7 @@ Images the Lumen Glass app loads over the network (jsDelivr, pinned by tag).
 | `icons/velvet` | Christmas Red icon pack: the 40 velvet and gold app tiles and a blank tile (lossless webp, 250 px) |
 | `icons/blackglass` | Black Glass icon pack: 50 apps and a blank tile, dark and light (`bg_l_*`), 192 px webp; source sheets in `source/blackglass` |
 | `icons/glow` | Glow Cards icon pack: 144 apps and a blank tile, dark (`glow_app_*`) and light (`glow_lt_app_*`), 192 px webp; source sheets in `source/glow_cards`. The app downloads them as `android_art/glow-*.zip` and `glow_light-*.zip` |
+| `icons/orbit` | Orbit icon pack: 144 apps and a blank tile, dark (`orbit_app_*`) and light (`orbit_lt_app_*`), 192 px webp; source sheets in `source/orbit_cards`. The app downloads them as `android_art/orbit-*.zip` and `orbit_light-*.zip` |
 | `labels` | The NEW ribbon |
 | `xmas_icons` | Christmas app icons (onboarding phone mock) |
 | `flags` | Language flags (language screen) |
